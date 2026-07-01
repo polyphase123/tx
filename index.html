@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive digital compliance guide for the 2026 ERC Resolution No. 18 Guidelines on Point-to-Point Limited Transmission, Associated Transmission Projects, and Priority Projects.">
+    <title>ERC Resolution No. 18, Series of 2026: Adopting the Implementing Rules for the Development, Ownership, and Operation of Point-to-Point Limited Transmission Facilities and for the Financing and Construction of Transmission Projects by Entities Other Than the Transmission Network Provider</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo" style="display: flex; flex-direction: column; align-items: flex-start; text-decoration: none; line-height: 1;">
+                <div>GridConnect<span>//18</span></div>
+                <div style="font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.8; margin-top: 4px; color: var(--text-secondary); font-family: var(--font-primary);">Sidequest by Engr. Franz Xyrlo I. Tobias, PEE</div>
+            </a>
+            <div class="nav-links">
+                <a href="#introduction" class="nav-link">Overview</a>
+                <a href="#point-to-point" class="nav-link">Point-to-Point</a>
+                <a href="#atp-guidelines" class="nav-link">ATP</a>
+                <a href="#priority-projects" class="nav-link">Priority Projects</a>
+                <a href="#checklists-annexes" class="nav-link">Checklists</a>
+                <a href="#qa-glossary" class="nav-link">Chatbot</a>
+            </div>
+            <button class="hamburger" id="mobMenuBtn" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Area -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ERC Resolution No. 18, Series of 2026:<br>
+                <span style="font-size: 18px; display: block; margin-top: 14px; line-height: 1.6; font-weight: 600; letter-spacing: -0.2px; color: var(--text-secondary); text-transform: uppercase;">
+                    Adopting the Implementing Rules for the Development, Ownership, and Operation of Point-to-Point Limited Transmission Facilities and for the Financing and Construction of Transmission Projects by Entities Other Than the Transmission Network Provider
+                </span>
+            </h1>
+            <p>A comprehensive, interactive handbook for private point-to-point lines, Associated Transmission Projects (ATPs), and Priority Projects, assisting Generation Companies, TRANSCO, and the TNP in navigating the technical and legal requirements of the grid.</p>
+            <a href="#introduction" class="btn btn-accent">Explore the Handbook</a>
+            
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-num">35</span>
+                <span class="stat-label">PDF Scanned Pages</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">24</span>
+                <span class="stat-label">Statutory Sections</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">6</span>
+                <span class="stat-label">Filing Annexes</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">100%</span>
+                <span class="stat-label">Filing Compliance</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Section with Sidebar Nav & Content Panel -->
+    <main class="main-layout">
+        
+        <!-- Sticky Sidebar Navigation -->
+        <aside class="sidebar">
+            <!-- PEE Sidequest Credit Card -->
+            <div class="interactive-card sidebar-sidequest" id="tobias-sidequest" style="border: 1.5px solid var(--color-accent) !important; padding: 14px; margin-bottom: 20px; background: linear-gradient(135deg, var(--bg-card) 0%, var(--color-accent-light) 100%); border-radius: var(--border-radius-md); box-shadow: 0 1px 3px rgba(0,0,0,0.02); position: relative; overflow: hidden;">
+                <div style="font-weight: 800; font-size: 10px; text-transform: uppercase; color: var(--color-accent); margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+                    <span>PEE Sidequest</span>
+                    <button class="info-trigger" data-popup="pop-sidequest" aria-label="Sidequest Info" style="width: 14px; height: 14px; font-size: 8px; line-height: 14px; padding: 0; background: var(--bg-tertiary); border: none; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center;">i</button>
+                </div>
+                <div style="gap: 10px; display: flex; align-items: center;">
+                    <div style="width: 32px; height: 32px; font-size: 12px; border-radius: 50%; background-color: var(--color-accent); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">FT</div>
+                    <div>
+                        <h4 style="font-size: 11px; margin: 0; font-weight: 800; text-transform: uppercase;">Engr. Franz Xyrlo I. Tobias, PEE</h4>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="sidebar-title">Handbook Chapters</h3>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item active" data-section="introduction"><a href="#introduction">Overview & Objectives <span class="num">01</span></a></li>
+                <li class="sidebar-item" data-section="point-to-point"><a href="#point-to-point">Dedicated Pt-P Lines <span class="num">02</span></a></li>
+                <li class="sidebar-item" data-section="atp-guidelines"><a href="#atp-guidelines">Associated Projects (ATPs) <span class="num">03</span></a></li>
+                <li class="sidebar-item" data-section="priority-projects"><a href="#priority-projects">Priority Projects (PPs) <span class="num">04</span></a></li>
+                <li class="sidebar-item" data-section="milestones"><a href="#milestones">Timeline & Milestones <span class="num">05</span></a></li>
+                <li class="sidebar-item" data-section="checklists-annexes"><a href="#checklists-annexes">Pre-Filing Checklists <span class="num">06</span></a></li>
+                <li class="sidebar-item" data-section="takeover-recovery"><a href="#takeover-recovery">Cost Takeover & Recovery <span class="num">07</span></a></li>
+                <li class="sidebar-item" data-section="fines-penalties"><a href="#fines-penalties">Fines & Penalties <span class="num">08</span></a></li>
+                <li class="sidebar-item" data-section="resolution-guidelines"><a href="#resolution-guidelines">Resolution 18 Focus <span class="num">09</span></a></li>
+                <li class="sidebar-item" data-section="qa-glossary"><a href="#qa-glossary">QA & Glossary <span class="num">10</span></a></li>
+                <li class="sidebar-item" data-section="knowledge-test"><a href="#knowledge-test">Compliance Test <span class="num">11</span></a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content Panel -->
+        <div class="content-panel">
+
+            <!-- Mobile-only PEE Sidequest -->
+            <div class="interactive-card mobile-sidequest" style="border: 1.5px solid var(--color-accent) !important; padding: 14px; margin-bottom: 20px; background: linear-gradient(135deg, var(--bg-card) 0%, var(--color-accent-light) 100%); border-radius: var(--border-radius-md); box-shadow: 0 1px 3px rgba(0,0,0,0.02); position: relative; overflow: hidden;">
+                <div style="font-weight: 800; font-size: 10px; text-transform: uppercase; color: var(--color-accent); margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center;">
+                    <span>PEE Sidequest</span>
+                    <button class="info-trigger" data-popup="pop-sidequest" aria-label="Sidequest Info" style="width: 14px; height: 14px; font-size: 8px; line-height: 14px; padding: 0; background: var(--bg-tertiary); border: none; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center;">i</button>
+                </div>
+                <div style="gap: 10px; display: flex; align-items: center;">
+                    <div style="width: 32px; height: 32px; font-size: 12px; border-radius: 50%; background-color: var(--color-accent); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; flex-shrink: 0;">FT</div>
+                    <div>
+                        <h4 style="font-size: 11px; margin: 0; font-weight: 800; text-transform: uppercase;">Engr. Franz Xyrlo I. Tobias, PEE</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PINNED TO TOP: Regulatory Compliance AI Chatbot -->
+            <div class="interactive-card chatbot-widget-pinned" id="ai-chatbot-widget">
+                <div class="card-title">
+                    <span>Transmission Compliance AI Chatbot <span class="pulse-indicator"></span></span>
+                    <div>
+                        <button class="info-trigger" data-popup="pop-qa" aria-label="Q&A Assistant Info">i</button>
+                    </div>
+                </div>
+                <p>Ask natural questions about the 2026 Transmission Guidelines. The AI will parse permutations and return answers citing specific Resolution No. 18 provisions.</p>
+                <div class="qa-chatbox" style="height: 380px;">
+                    <div class="qa-messages" id="qaMessages">
+                        <div class="qa-msg bot">Hello! I am your regulatory transmission compliance assistant. Type any question about Resolution No. 18 (e.g., "what is an ATP?", "who takes over the facilities?", or "what is the safety margin for circuit breakers?"), and I will provide the citation and answer.</div>
+                    </div>
+                    <div class="qa-suggestions">
+                        <button class="qa-suggest-btn" data-q="What is an Associated Transmission Project?">What is an ATP?</button>
+                        <button class="qa-suggest-btn" data-q="Who pays for takeover cost recovery?">Cost Recovery Takeover</button>
+                        <button class="qa-suggest-btn" data-q="What is the safety margin for breakers?">Breaker Safety Margin</button>
+                    </div>
+                    <div class="qa-input-area">
+                        <input type="text" id="qaInput" class="qa-input" placeholder="Ask about Resolution 18 (e.g. ATPs, Point-to-Point, Priority Projects, kAIC margins)...">
+                        <button class="qa-send-btn" id="qaSendBtn">Ask AI</button>
+                    </div>
+                </div>
+
+                <!-- Collapsible Directory of Q&As -->
+                <details open class="chatbot-questions-details" style="margin-top: 14px; border: var(--border-width) var(--border-style) var(--border-color); border-radius: var(--border-radius-sm); background-color: var(--bg-secondary);">
+                    <summary style="padding: 10px 14px; font-weight: 700; font-size: 13px; cursor: pointer; user-select: none; display: flex; justify-content: space-between; align-items: center;">
+                        <span>Browse All 100 Compliance Questions</span>
+                        <span class="details-icon">&#9662;</span>
+                    </summary>
+                    <div class="questions-directory" id="qaDirectory" style="padding: 14px; max-height: 400px; overflow-y: auto; display: flex; flex-direction: column; gap: 14px; border-top: var(--border-width) var(--border-style) var(--border-color); background-color: var(--bg-card);">
+                        <!-- Populated dynamically via JS -->
+                    </div>
+                </details>
+            </div>
+
+            <!-- Chapter 01: Introduction & Overview -->
+            <section id="introduction" class="guide-section">
+                <div class="section-tag">Chapter 01</div>
+                <h2>Overview of ERC Resolution No. 18, Series of 2026</h2>
+                <p>On June 08, 2026, the Energy Regulatory Commission (ERC) adopted <strong>Implementing Rules for the Development, Ownership, and Operation of Point-to-Point Limited Transmission Facilities and for the Financing and Construction of Transmission Projects by Entities Other Than the Transmission Network Provider</strong> under Resolution No. 18, Series of 2026.</p>
+                <p>This landmark regulatory framework implements the policies of Department of Energy (DOE) Circulars <strong>DC2026-01-0001</strong> and <strong>DC2026-02-0007</strong>. It addresses a critical grid constraint: allowing private Generation Companies (GenCos) and the National Transmission Corporation (TRANSCO) to finance and construct vital grid connection infrastructure when the Transmission Network Provider (TNP - NGCP) is unable to build them in time to meet power project commercial deadlines. This ensures generation projects, especially renewable energy capacities, are not stranded due to transmission delays.</p>
+                
+                <div class="callout">
+                    <h4>Regulatory Objectives <button class="info-trigger" data-popup="pop-intro-callout" aria-label="Intro Info">i</button></h4>
+                    <p>The rules seek to ensure power supply security and reliability by governing point-to-point lines, Associated Transmission Projects (ATPs), and TRANSCO Priority Projects. It defines clear mechanisms for takeover, optimized cost recovery through the TNP's rate resets, and regulatory transparency to protect electricity end-users.</p>
+                    <span class="citation-ref">Ref: ERC Resolution No. 18, Series of 2026, Article I, Section 1</span>
+                </div>
+            </section>
+
+            <!-- Chapter 02: Dedicated Point-to-Point Lines -->
+            <section id="point-to-point" class="guide-section">
+                <div class="section-tag">Chapter 02</div>
+                <h2>Dedicated Point-to-Point limited facilities</h2>
+                <p>Under Section 9 of the EPIRA, Generation Companies are permitted to develop, own, and operate dedicated point-to-point limited transmission facilities, subject to prior authorization by the ERC. These lines are dedicated solely to connecting a generation plant to the grid.</p>
+                
+                <div class="callout warning-callout">
+                    <h4>Critical Restriction: Single-User Condition</h4>
+                    <p>Point-to-point facilities must be utilized <strong>solely</strong> by the applicant Generation Company for connecting to the transmission grid. A facility utilized by multiple generating plants covered by different Certificates of Compliance (COCs)—even if owned by the same GenCo or through sister SPVs under one parent company—<strong>shall not</strong> qualify as a point-to-point limited facility.</p>
+                    <span class="citation-ref">Ref: Resolution No. 18, Article II, Section 4</span>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Point-to-Point Compliance Checker -->
+                    <div class="interactive-card" id="ptp-checker-widget">
+                        <div class="card-title">
+                            Point-to-Point Compliance Tool
+                            <button class="info-trigger" data-popup="pop-ptp-checker" aria-label="Ptp Checker Info">i</button>
+                        </div>
+                        <p>Evaluate if your transmission facility qualifies as a Dedicated Point-to-Point under Article II or will trigger a mandatory ownership transfer.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">How many generating plants will utilize this facility?</label>
+                            <select id="ptpGenCount" class="form-control">
+                                <option value="1">Exactly One (1) Generating Plant</option>
+                                <option value="multiple">Multiple (2+) Generating Plants</option>
+                            </select>
+                        </div>
+                        
+                        <div id="ptpSpvGroup" class="form-group" style="display: none;">
+                            <label class="form-label">Are these plants owned by separate entities or sister SPVs with different COCs?</label>
+                            <select id="ptpSpvStatus" class="form-control">
+                                <option value="same">Single Entity, Single COC</option>
+                                <option value="diff">Different COCs / Multiple Corporate SPVs</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Will this facility connect any third-party load customer or serve public use?</label>
+                            <select id="ptpPublicUse" class="form-control">
+                                <option value="no">No, purely sole generation connection</option>
+                                <option value="yes">Yes, connects public load or other users</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-accent" id="checkPtpBtn">Check Compliance</button>
+                        
+                        <div class="check-result-container" id="ptpResult" style="display:none; margin-top: 14px;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Corporate Structure / Multi-COC SPV Diagnostic -->
+                    <div class="interactive-card" id="spv-diagnostic-widget">
+                        <div class="card-title">
+                            Multi-COC SPV Diagnostic Tool
+                            <button class="info-trigger" data-popup="pop-spv-diagnostic" aria-label="SPV Diagnostic Info">i</button>
+                        </div>
+                        <p>Analyze how your corporate relationship structure and Certificate of Compliance (COC) distribution affect Point-to-Point status.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">How are the connected plants structured corporately?</label>
+                            <select id="spvCorpStruct" class="form-control">
+                                <option value="single">Single Generation Company (No SPVs)</option>
+                                <option value="sister">Sister SPVs under a Common Parent Company</option>
+                                <option value="unrelated">Independent Unrelated Companies</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Are there separate Certificates of Compliance (COCs) per plant?</label>
+                            <select id="spvCocStatus" class="form-control">
+                                <option value="one">Single COC for all units/plants</option>
+                                <option value="multiple">Separate COCs for each unit/SPV</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-accent" id="diagnoseSpvBtn">Diagnose Legal Status</button>
+                        
+                        <div class="check-result-container" id="spvResult" style="display:none; margin-top: 14px;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 03: Associated Transmission Projects (ATPs) -->
+            <section id="atp-guidelines" class="guide-section">
+                <div class="section-tag">Chapter 03</div>
+                <h2>Associated Transmission Projects (ATPs) by GenCos</h2>
+                <p>When the grid requires expansion beyond a GenCo's dedicated line (e.g. substation upgrades, network line expansions), and the TNP is unable to construct them in time, a <strong>Qualified Generation Company</strong> may be authorized to finance and construct these <strong>Associated Transmission Projects (ATPs)</strong>.</p>
+
+                <div class="grid-2">
+                    <!-- ATP Eligibility Wizard (Adapting Exemption Wizard) -->
+                    <div class="interactive-card" id="atp-wizard-widget">
+                        <div class="card-title">
+                            ATP Eligibility Wizard
+                            <button class="info-trigger" data-popup="pop-atp-wizard" aria-label="ATP Wizard Info">i</button>
+                        </div>
+                        <p>Analyze if your project qualifies for private financing and construction as an ATP under Article III, Section 8 criteria.</p>
+                        
+                        <div id="atpWizardContainer" class="wizard-container">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <!-- MOA Minimum Clause Builder -->
+                    <div class="interactive-card" id="moa-builder-widget">
+                        <div class="card-title">
+                            MOA Minimum Clause Builder
+                            <button class="info-trigger" data-popup="pop-moa-builder" aria-label="MOA Builder Info">i</button>
+                        </div>
+                        <p>Generate draft clauses for the takeover agreement between the GenCo and the TNP satisfying Article III, Section 9 rules.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Project Name</label>
+                            <input type="text" id="moaProjName" class="form-control" placeholder="e.g. Laoag Solar Connection Facility" value="Laoag Solar Substation Connection Project">
+                        </div>
+                        
+                        <div class="grid-2" style="gap: 10px; margin-bottom: 0;">
+                            <div class="form-group">
+                                <label class="form-label">Estimated Project Cost (M PHP)</label>
+                                <input type="number" id="moaProjCost" class="form-control" value="250.0" step="10">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Penalties / Liquidated Damages (% / Day)</label>
+                                <select id="moaPenaltyRate" class="form-control">
+                                    <option value="0.1">0.1% per Day of Delay (ERC Standard)</option>
+                                    <option value="0.05">0.05% per Day of Delay</option>
+                                    <option value="0.15">0.15% per Day of Delay</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Dispute Resolution Venue</label>
+                            <select id="moaDisputeForum" class="form-control">
+                                <option value="erc">Energy Regulatory Commission (ERC) Arbitration</option>
+                                <option value="pdrci">PDRCI Mediation & Arbitration</option>
+                                <option value="court">Standard Judicial System of the Philippines</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-accent" id="buildMoaBtn">Generate MOA Draft Clauses</button>
+                        
+                        <div class="check-result-container" id="moaResult" style="display:none; margin-top: 14px; max-height: 250px; overflow-y: auto; text-align: left; font-family: monospace; font-size: 11px; white-space: pre-wrap; background: var(--bg-secondary); padding: 10px; border-radius: var(--border-radius-sm); border: var(--border-width) var(--border-style) var(--border-color);">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 04: TRANSCO Priority Projects -->
+            <section id="priority-projects" class="guide-section">
+                <div class="section-tag">Chapter 04</div>
+                <h2>TRANSCO Priority Projects (PPs)</h2>
+                <p><strong>Priority Projects (PPs)</strong> are transmission assets identified by the DOE, in consultation with the TNP, SO, TRANSCO, and Market Operator, as critical to grid security and the country's energy transition. Under DC2026-02-0007, TRANSCO is designated to finance and/or construct these PPs, on its own or jointly with other government agencies or private entities.</p>
+                
+                <div class="grid-2">
+                    <div class="interactive-card">
+                        <div class="card-title">Prior ERC Approval & Impleading</div>
+                        <p>Prior to construction, TRANSCO must seek ERC approval by proving the project meets DOE Priority criteria. In all applications, TRANSCO <strong>must implead the TNP (NGCP) and all affected Generation Companies or Distribution Utilities</strong> as necessary parties to satisfy administrative due process.</p>
+                        <span class="citation-ref">Ref: Resolution No. 18, Article IV, Section 12 & 18</span>
+                    </div>
+
+                    <!-- Priority Project Planner -->
+                    <div class="interactive-card" id="pp-planner-widget">
+                        <div class="card-title">
+                            Priority Project Framework Planner
+                            <button class="info-trigger" data-popup="pop-pp-planner" aria-label="PP Planner Info">i</button>
+                        </div>
+                        <p>Select a procurement mode to see the required competitive framework and cost recovery path for TRANSCO Priority Projects.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Procurement & Financing Scheme</label>
+                            <select id="ppScheme" class="form-control">
+                                <option value="transco">TRANSCO Sole Financing (Own Funds)</option>
+                                <option value="joint">Joint Venture / Partnership with Private Entities</option>
+                                <option value="gocc">Joint Implementation with other GOCCs / Agencies</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-accent" id="planPpBtn">Generate Framework</button>
+
+                        <div class="check-result-container" id="ppResult" style="display:none; margin-top:14px;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 05: Timelines & Milestone Calculator -->
+            <section id="milestones" class="guide-section">
+                <div class="section-tag">Chapter 05</div>
+                <h2>TIMELINE & MILESTONES</h2>
+                <p>Compliance timelines for transmission construction must align with the target commercial operations of the associated generation projects. The milestones cover pre-construction studies, contract execution, and testing/commissioning phases.</p>
+                
+                <div class="grid-2">
+                    <!-- Milestone Calculator -->
+                    <div class="interactive-card" id="milestone-calc-widget">
+                        <div class="card-title">
+                            Transmission Project Milestone Calculator
+                            <button class="info-trigger" data-popup="pop-timeline" aria-label="Timeline Info">i</button>
+                        </div>
+                        <p>Input the target commercial operation date of your generation facility to compute regulatory and construction deadlines for connection facilities.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Target Plant Commercial Operation Date</label>
+                            <input type="date" id="plantTargetDate" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Project Type</label>
+                            <select id="milestoneProjType" class="form-control">
+                                <option value="ptp">Dedicated Point-to-Point (Sec 4)</option>
+                                <option value="atp">Associated Transmission Project (Sec 8)</option>
+                                <option value="pp">Priority Project (Sec 11)</option>
+                            </select>
+                        </div>
+                        
+                        <button class="btn btn-accent" id="calcMilestonesBtn">Compute Timeline</button>
+                        
+                        <div class="milestone-results" id="milestoneResults" style="display: none;">
+                            <div class="milestone-item">
+                                <div><strong>System Impact Study (SIS) Approval</strong></div>
+                                <div class="val" id="msSis">--</div>
+                            </div>
+                            <div class="milestone-item">
+                                <div><strong>Facilities Study (FS) Completion</strong></div>
+                                <div class="val" id="msFs">--</div>
+                            </div>
+                            <div class="milestone-item">
+                                <div><strong>MOA Execution & ERC Filing</strong></div>
+                                <div class="val" id="msMoa">--</div>
+                            </div>
+                            <div class="milestone-item">
+                                <div><strong>Target Construction Start</strong></div>
+                                <div class="val" id="msConstStart">--</div>
+                            </div>
+                            <div class="milestone-item">
+                                <div><strong>Testing & Commissioning Windows</strong></div>
+                                <div class="val" id="msTesting">--</div>
+                            </div>
+                            <div class="milestone-item">
+                                <div><strong>Takeover & Commercial Operations</strong></div>
+                                <div class="val" id="msCod">--</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Project Stepper -->
+                    <div class="interactive-card">
+                        <div class="card-title">5-Stage Project Lifecycle</div>
+                        <div class="stepper-horizontal" id="projectStepper" style="display:flex; flex-direction:column; gap:14px; padding-top:10px;">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 06: Pre-Filing Checklists & Annexes Explorer -->
+            <section id="checklists-annexes" class="guide-section">
+                <div class="section-tag">Chapter 06</div>
+                <h2>ANNEXES & APPENDICES EXPLORER</h2>
+                <p>Prior to filing an application for dedicated point-to-point lines, ATPs, or Priority Projects, applicants must comply with strict legal, financial, and technical pre-filing requirements. These are detailed in Annexes A-1 to A-6.</p>
+                
+                <!-- Interactive Requirement Checklist Explorer -->
+                <div class="interactive-card" id="checklist-explorer-widget">
+                    <div class="card-title">
+                        Interactive Checklists Tracker
+                        <button class="info-trigger" data-popup="pop-checklists" aria-label="Checklist Info">i</button>
+                    </div>
+                    <p>Select a project type to view and tick off the mandatory regulatory documents required under Resolution 18. Your progress is saved locally.</p>
+                    
+                    <div class="tab-container" style="display:flex; gap:10px; margin-bottom:14px; border-bottom:var(--border-width) var(--border-style) var(--border-color); padding-bottom:8px;">
+                        <button class="tab-btn active" data-tab="annex-a1">Dedicated Pt-P (Annex A-1)</button>
+                        <button class="tab-btn" data-tab="annex-a3">ATP GenCo (Annex A-3)</button>
+                        <button class="tab-btn" data-tab="annex-a5">Priority TRANSCO (Annex A-5)</button>
+                        <button class="tab-btn" data-tab="annex-a6">CAPEX Forecasts (Annex A-6)</button>
+                    </div>
+                    
+                    <div class="checklist-progress-bar-container" style="height:10px; background:var(--bg-tertiary); border-radius:5px; margin-bottom:14px; overflow:hidden;">
+                        <div id="checklistProgress" style="width:0%; height:100%; background:var(--color-accent); transition:width 0.3s ease;"></div>
+                    </div>
+                    <div id="checklistProgressText" style="font-size:12px; font-weight:700; margin-bottom:14px; color:var(--text-secondary);">0% Completed (0 of 0 items checked)</div>
+
+                    <div id="checklistContent" class="checklist-content-area" style="max-height: 400px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; padding-right: 10px;">
+                        <!-- Checkbox list populated via JS -->
+                    </div>
+                    
+                    <button class="btn btn-secondary" id="resetChecklistBtn" style="margin-top:14px;">Reset Progress</button>
+                </div>
+            </section>
+
+            <!-- Chapter 07: Cost Takeover & Recovery Mechanics -->
+            <section id="takeover-recovery" class="guide-section">
+                <div class="section-tag">Chapter 07</div>
+                <h2>TAKEOVER & COST RECOVERY MECHANICS</h2>
+                <p>Upon completion and commissioning of an ATP or Priority Project, the facility is turned over to the TNP (NGCP) for operation and maintenance. The ownership is legally transferred to TRANSCO under separate agreements.</p>
+                <p>The financing entity (GenCo or TRANSCO) recovers its costs via the TNP. The TNP reimburses the actual/agreed cost, which is optimized by the Commission. The TNP then recovers this optimized amount from transmission customers by including the asset in its Regulatory Asset Base (RAB) and Maximum Annual Revenue (MAR) during its subsequent rate reset application.</p>
+
+                <div class="grid-2">
+                    <!-- Takeover Cost Breakdown & BOM Builder -->
+                    <div class="interactive-card" id="bom-builder-widget">
+                        <div class="card-title">
+                            Bill of Materials & Takeover Cost Estimator
+                            <button class="info-trigger" data-popup="pop-bom" aria-label="BOM Info">i</button>
+                        </div>
+                        <p>Simulate the itemized Bill of Materials (BOM) cost breakdown and estimate the optimized takeover value subject to ERC rate optimization.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Asset Component Class</label>
+                            <select id="bomComponentClass" class="form-control">
+                                <option value="substation">Substation / Switchyard Upgrades</option>
+                                <option value="line">Transmission Line & Towers</option>
+                                <option value="other">Civil Works & Grounding</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Equipment Specification</label>
+                            <select id="bomSpecs" class="form-control">
+                                <!-- Populated dynamically based on class -->
+                            </select>
+                        </div>
+
+                        <div class="grid-2" style="gap:10px;">
+                            <div class="form-group">
+                                <label class="form-label">Quantity</label>
+                                <input type="number" id="bomQty" value="1" min="1" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Unit Cost (M PHP)</label>
+                                <input type="number" id="bomUnitCost" value="10.0" step="0.1" min="0.1" class="form-control">
+                            </div>
+                        </div>
+
+                        <button class="btn btn-accent" id="addBomItemBtn">Add Component</button>
+
+                        <div class="table-container" style="margin-top:14px; max-height:200px; overflow-y:auto; border:var(--border-width) var(--border-style) var(--border-color); border-radius:var(--border-radius-sm);">
+                            <table style="width:100%; border-collapse:collapse; font-size:11px; text-align:left;" id="bomTable">
+                                <thead>
+                                    <tr style="background:var(--bg-tertiary); border-bottom:var(--border-width) var(--border-style) var(--border-color);">
+                                        <th style="padding:8px;">Component</th>
+                                        <th style="padding:8px;">Qty</th>
+                                        <th style="padding:8px;">Unit Cost</th>
+                                        <th style="padding:8px;">Total (M PHP)</th>
+                                        <th style="padding:8px; text-align:center;">Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Populated via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div style="margin-top:14px; padding:10px; background:var(--bg-tertiary); border-radius:var(--border-radius-sm); font-size:12px;">
+                            <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+                                <span>Total Estimated Cost:</span>
+                                <strong id="totalBomCost">PHP 0.00 M</strong>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; margin-bottom:4px;">
+                                <span>Optimization Rate:</span>
+                                <select id="bomOptRate" style="font-size:11px; border:var(--border-width) var(--border-style) var(--border-color); border-radius:var(--border-radius-sm); padding:2px;">
+                                    <option value="1.0">100% (Fully Prudent)</option>
+                                    <option value="0.9">90% (Standard Optimization)</option>
+                                    <option value="0.8">80% (Conservative Optimization)</option>
+                                </select>
+                            </div>
+                            <div style="display:flex; justify-content:space-between; border-top:var(--border-width) var(--border-style) var(--border-color); padding-top:6px; font-weight:700; color:var(--color-accent);">
+                                <span>Optimized Takeover Value:</span>
+                                <span id="optimizedTakeoverVal">PHP 0.00 M</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Grid Technical Simulator Sandbox (Forecasting & Assessment under Annex A-6) -->
+                    <div class="interactive-card" id="technical-simulator-widget">
+                        <div class="card-title">
+                            Grid Compliance Technical Simulator
+                            <button class="info-trigger" data-popup="pop-tech-sim" aria-label="Tech Sim Info">i</button>
+                        </div>
+                        <p>Simulate grid operations (short circuit kAIC margin, line capacity load, voltage variation) to check PGC technical compliance for connection.</p>
+                        
+                        <div class="tab-container" style="display:flex; gap:10px; margin-bottom:14px; border-bottom:var(--border-width) var(--border-style) var(--border-color); padding-bottom:8px;">
+                            <button class="sim-tab-btn active" data-sim="short-circuit">Short Circuit Duty</button>
+                            <button class="sim-tab-btn" data-sim="capacity-load">Line Loading</button>
+                            <button class="sim-tab-btn" data-sim="voltage-variation">Voltage Variation</button>
+                        </div>
+
+                        <!-- Short Circuit Panel -->
+                        <div id="simPanelShortCircuit" class="sim-panel">
+                            <div class="form-group">
+                                <label class="form-label">Circuit Breaker Interrupting Rating (kAIC)</label>
+                                <input type="range" id="simKaicRating" min="20" max="60" value="40" step="5" class="form-control-range" style="width:100%;">
+                                <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--text-secondary); margin-top:2px;">
+                                    <span>20 kAIC</span>
+                                    <strong>Selected: <span id="simKaicRatingVal">40</span> kAIC</strong>
+                                    <span>60 kAIC</span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Maximum Calculated Fault Current (kA)</label>
+                                <input type="range" id="simFaultCurrent" min="15" max="55" value="30" step="1" class="form-control-range" style="width:100%;">
+                                <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--text-secondary); margin-top:2px;">
+                                    <span>15 kA</span>
+                                    <strong>Selected: <span id="simFaultCurrentVal">30</span> kA</strong>
+                                    <span>55 kA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Capacity Load Panel -->
+                        <div id="simPanelCapacityLoad" class="sim-panel" style="display:none;">
+                            <div class="form-group">
+                                <label class="form-label">Line Monitored Capacity (MVA)</label>
+                                <input type="number" id="simLineMva" value="100" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Normal Peak Load (MW)</label>
+                                <input type="number" id="simNormalMw" value="70" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">N-1 Contingency Peak Load (MW)</label>
+                                <input type="number" id="simN1Mw" value="95" class="form-control">
+                            </div>
+                        </div>
+
+                        <!-- Voltage Variation Panel -->
+                        <div id="simPanelVoltageVariation" class="sim-panel" style="display:none;">
+                            <div class="form-group">
+                                <label class="form-label">Nominal Grid Bus Voltage</label>
+                                <select id="simNominalKv" class="form-control">
+                                    <option value="230">230 kV (Transmission Backbone)</option>
+                                    <option value="115">115 kV (Luzon Sub-transmission)</option>
+                                    <option value="69">69 kV (Vis/Min Sub-transmission)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Measured / Forecasted Bus Voltage (kV)</label>
+                                <input type="number" id="simMeasuredKv" value="235" class="form-control">
+                            </div>
+                        </div>
+
+                        <button class="btn btn-accent" id="runTechSimBtn" style="margin-top:10px;">Run Technical Assessment</button>
+
+                        <div class="check-result-container" id="simResult" style="display:none; margin-top:14px;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 08: Fines & Penalties -->
+            <section id="fines-penalties" class="guide-section">
+                <div class="section-tag">Chapter 08</div>
+                <h2>FINES & PENALTIES</h2>
+                <p>Compliance with the guidelines, execution of MOAs, and integration timelines is mandatory. Any Generation Company, Qualified Generation Company, TRANSCO, or the TNP found in violation of these Implementing Rules will be subject to administrative fines and penalties.</p>
+                <p>Penalties are levied in accordance with Article VII of <strong>ERC Resolution No. 03, Series of 2009</strong> (imposing administrative sanctions pursuant to Section 46 of the EPIRA). In addition to monetary fines, non-compliance can lead to the summary disapproval of connection permits and rate-recovery claims.</p>
+
+                <div class="grid-2">
+                    <!-- Dispute Resolution & Liquidated Damages Sandbox -->
+                    <div class="interactive-card" id="dispute-sandbox-widget">
+                        <div class="card-title">
+                            Dispute & Liquidated Damages Sandbox
+                            <button class="info-trigger" data-popup="pop-dispute-sandbox" aria-label="Dispute Sandbox Info">i</button>
+                        </div>
+                        <p>Simulate construction delays and contractual breaches to estimate liquidated damages and view the legal escalation stages under Section 9(i) & (j).</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Delay Scenario</label>
+                            <select id="disputeScenario" class="form-control">
+                                <option value="genco">GenCo delays completion of Associated Project (ATP)</option>
+                                <option value="tnp">TNP (NGCP) delays physical takeover of finished facility</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Estimated Facility Cost (M PHP)</label>
+                            <input type="number" id="disputeFacilityCost" class="form-control" value="200.0">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Delay Duration (in Days): <span id="disputeDaysVal" style="font-weight: 700; color: var(--color-accent);">45</span> days</label>
+                            <input type="range" id="disputeDays" class="form-control-range" min="1" max="180" value="45" style="width: 100%;">
+                        </div>
+
+                        <button class="btn btn-accent" id="simulateDisputeBtn">Simulate Escalation</button>
+                        
+                        <div class="check-result-container" id="disputeResult" style="display:none; margin-top: 14px; text-align: left;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Sworn Permit Statement Builder (Adapting Sworn Observer Form Builder) -->
+                    <div class="interactive-card" id="sworn-builder-widget">
+                        <div class="card-title">
+                            Permit Filing Sworn Builder
+                            <button class="info-trigger" data-popup="pop-sworn" aria-label="Sworn Builder Info">i</button>
+                        </div>
+                        <p>Generate the mandatory Sworn Statement / Manifestation of Permit Filing required under Annex A-1, Item 12 for submission to the Commission.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Authorized Representative Name</label>
+                            <input type="text" id="swornRepName" placeholder="e.g. Juan Dela Cruz" class="form-control">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Company Name (Applicant)</label>
+                            <input type="text" id="swornCompany" placeholder="e.g. Luzon Clean Energy Corp." class="form-control">
+                        </div>
+
+                        <div class="grid-2" style="gap:10px;">
+                            <div class="form-group">
+                                <label class="form-label">Permit / Certificate</label>
+                                <input type="text" id="swornPermit" placeholder="e.g. Environmental Compliance Certificate" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Agency</label>
+                                <input type="text" id="swornAgency" placeholder="e.g. DENR-EMB" class="form-control">
+                            </div>
+                        </div>
+
+                        <button class="btn btn-accent" id="buildSwornBtn">Generate Sworn Statement</button>
+
+                        <div id="swornResultContainer" style="display:none; margin-top:14px;">
+                            <div style="background:var(--bg-tertiary); padding:10px; border-radius:var(--border-radius-sm); font-family:monospace; font-size:10px; white-space:pre-wrap; max-height:150px; overflow-y:auto;" id="swornText">
+                                <!-- Populated via JS -->
+                            </div>
+                            <button class="btn btn-secondary" id="copySwornBtn" style="margin-top:8px; width:100%; font-size:11px;">Copy to Clipboard</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 09: Resolution 18 Focus & Final Provisions -->
+            <section id="resolution-guidelines" class="guide-section">
+                <div class="section-tag">Chapter 09</div>
+                <h2>ERC Resolution No. 18, Series of 2026 Focus</h2>
+                <p>This section explores key administrative provisions governing transitions, exceptions, and statutory continuity under the guidelines.</p>
+                
+                <div class="grid-2">
+                    <!-- Legacy Point-to-Point Asset Transition Path Finder -->
+                    <div class="interactive-card" id="legacy-pathfinder-widget">
+                        <div class="card-title">
+                            Legacy Pt-P Asset Transition Path Finder
+                            <button class="info-trigger" data-popup="pop-legacy-pathfinder" aria-label="Legacy Pathfinder Info">i</button>
+                        </div>
+                        <p>Evaluate existing point-to-point lines or pending applications under the Section 19 transitory provisions.</p>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Was construction completed and operating before June 2026?</label>
+                            <select id="legacyDate" class="form-control">
+                                <option value="yes">Yes, completed/operating before June 2026</option>
+                                <option value="no">No, built/planned after June 2026</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Is there an active or pending Certificate of Compliance (COC)?</label>
+                            <select id="legacyCoc" class="form-control">
+                                <option value="yes">Yes, active or pending COC</option>
+                                <option value="no">No active/pending COC</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Does the line connect or serve other grid users (such as neighboring plants)?</label>
+                            <select id="legacyOtherUsers" class="form-control">
+                                <option value="no">No, connects only our single generation plant</option>
+                                <option value="yes">Yes, serves other plants or public load</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-accent" id="findLegacyPathBtn">Determine Transition Path</button>
+                        
+                        <div class="check-result-container" id="legacyResult" style="display:none; margin-top: 14px; text-align: left;">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <div style="display: flex; flex-direction: column; gap: 20px;">
+                        <div class="interactive-card" style="margin-bottom: 0;">
+                            <div class="card-title">Exceptions Clause (Sec 23)</div>
+                            <p>Under <strong>Section 23</strong>, the Commission may allow exceptions from any provisions of these Rules for good cause. The exception must be found in public interest and cannot run contrary to statutory laws.</p>
+                        </div>
+                        <div class="interactive-card" style="margin-bottom: 0;">
+                            <div class="card-title">Effectivity (Sec 24)</div>
+                            <p>Under <strong>Section 24</strong>, these Implementing Rules take effect exactly fifteen (15) days following publication in a newspaper of general circulation (published in June 2026).</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 10: Searchable Glossary & QA -->
+            <section id="qa-glossary" class="guide-section">
+                <div class="section-tag">Chapter 10</div>
+                <h2>QA & REGULATORY GLOSSARY</h2>
+                <p>A reference glossary of terms and acronyms used in ERC Resolution No. 18, Series of 2026, alongside an interactive search tool.</p>
+                
+                <!-- Searchable Glossary -->
+                <div class="interactive-card">
+                    <div class="card-title">Regulatory Definitions</div>
+                    <div class="form-group">
+                        <input type="text" id="glossarySearch" class="form-control" placeholder="Search glossary terms (e.g. ATP, Priority, TNP)...">
+                    </div>
+                    <div class="glossary-list" id="glossaryList" style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; max-height: 400px; overflow-y: auto; padding-right:10px;">
+                        <!-- Populated via JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Chapter 11: Compliance Knowledge Test -->
+            <section id="knowledge-test" class="guide-section">
+                <div class="section-tag">Chapter 11</div>
+                <h2>COMPLIANCE KNOWLEDGE TEST</h2>
+                <p>Test your organization's compliance readiness. Assess your understanding of point-to-point ownership limits, ATP takeovers, TRANSCO Priority projects, and pre-filing requirements.</p>
+
+                <!-- Compliance Knowledge Quiz -->
+                <div class="interactive-card" id="quiz-widget">
+                    <div class="card-title" id="quizTitle">
+                        Resolution 18 Readiness Quiz
+                        <button class="info-trigger" data-popup="pop-quiz" aria-label="Quiz Info">i</button>
+                    </div>
+                    
+                    <div id="quizContainer" style="padding-top:10px;">
+                        <div id="quizQuestion" style="font-weight:700; margin-bottom:14px; font-size:15px; line-height: 1.5; text-align: left;">Loading question...</div>
+                        <div id="quizOptions" style="display:flex; flex-direction:column; gap:10px; margin-bottom:14px;">
+                            <!-- Option buttons populated by JS -->
+                        </div>
+                        <div id="quizExplanation" style="display:none; margin-top:14px; padding:14px; border-radius:var(--border-radius-md); border:var(--border-width) var(--border-style) var(--border-color); background-color:var(--bg-secondary); font-size:12.5px; line-height:1.6; text-align:left;">
+                            <!-- Explanations populated by JS -->
+                        </div>
+                        <button class="btn btn-accent" id="quizNextBtn" style="display:none; width:100%; margin-top:14px;">Next Question</button>
+                        <div style="display:flex; justify-content:space-between; align-items:center; font-size:12px; color:var(--text-secondary); margin-top:16px; border-top:var(--border-width) var(--border-style) var(--border-color); padding-top:12px;">
+                            <span id="quizProgress">Question 1 of 50</span>
+                            <span id="quizScore" style="font-weight:700; color:var(--color-accent);">Score: 0</span>
+                        </div>
+                    </div>
+
+                    <div id="quizResult" style="display:none; text-align:center; padding:20px 0;">
+                        <h3 style="font-size:24px; color:var(--color-accent); margin-bottom:10px;">Evaluation Complete</h3>
+                        <p style="font-size:16px; margin-bottom:20px;" id="quizFinalMsg">You scored 8/10. Ready for filing compliance!</p>
+                        <button class="btn btn-accent" id="restartQuizBtn">Retake Quiz</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer style="margin-top:80px; padding-top:40px; border-top:var(--border-width) var(--border-style) var(--border-color); display:flex; justify-content:space-between; align-items:center; color:var(--text-muted); font-size:11px; font-family:var(--font-primary);">
+                <div>
+                    <div>GridConnect // ERC Resolution 18 Compliance Hub</div>
+                    <div style="margin-top:4px;">Sidequest by Engr. Franz Xyrlo I. Tobias, PEE. Built with advanced regulatory tools.</div>
+                </div>
+                <div>Released July 2026. Aligned with ERC regulations.</div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Interactive Popups / Modals (All Mapped) -->
+    <div class="modal-overlay" id="infoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn">&times;</button>
+            <h3 id="modalTitle">Compliance Context</h3>
+            <p id="modalBody">This is the compliance detail information.</p>
+        </div>
+    </div>
+
+    <!-- Scroll-to-Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">
+        <svg viewBox="0 0 100 100" width="46" height="46">
+            <circle cx="50" cy="50" r="42" fill="none" stroke="var(--border-color)" stroke-width="3"></circle>
+            <circle cx="50" cy="50" r="42" fill="none" stroke="var(--color-accent)" stroke-width="3" stroke-dasharray="264" stroke-dashoffset="264" id="circleProgressPath"></circle>
+            <path d="M50 32 L32 50 L45 50 L45 68 L55 68 L55 50 L68 50 Z" fill="var(--text-primary)"></path>
+        </svg>
+    </button>
+
+    <!-- Mobile Sidebar Backdrop Overlay -->
+    <div class="sidebar-overlay-backdrop" id="sidebarOverlayBackdrop"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
